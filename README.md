@@ -2,7 +2,7 @@
 
 Type on a bare desk and let one phone camera read it. No keyboard, no headset, nothing on your hands.
 
-This is a research project, written up here: **[I'm building a keyboardless keyboard](https://alidadi.me/notes/keyboardless-keyboard/)**.
+This is a research project, written up here: **[I'm building a keyboardless keyboard](https://tinyjar.app/notes/keyboardless-keyboard/)**.
 
 ## Where it stands
 
