@@ -46,13 +46,22 @@ Training uses a real keyboard as the teacher: you type normally while a keylogge
 | `REPORT.md` | The running lab notebook from the first weeks |
 | `mat/` | A printable A4 keyboard mat (an experiment, not required) |
 
+## Data
+
+A privacy-redacted set of my recordings is published as a dataset: **[pxshaa/bare-desk-typing](https://huggingface.co/datasets/pxshaa/bare-desk-typing)** on Hugging Face (CC BY-NC 4.0, about 450 MB).
+
+- **5 bare-desk sessions:** overhead video, hand landmarks and the prompted sentences, including both blind tests.
+- **5 keyboard sessions:** overhead video, hand landmarks and every key press. The laptop screen is pixelated and private passages are cut out.
+
+The dataset card describes every file, the splits and the redactions. Third-party datasets are linked there and below, not re-hosted.
+
 ## What is not included
 
-- **Recordings.** The videos and keystroke logs stay private, because they contain real typing.
+- **Some recordings.** Sessions that were accidental or that I chose to keep private are left out of the dataset.
 - **Trained weights.** They were trained on my recordings and on How We Type, whose licence is non-commercial.
 - **The personal vocabulary.** The decoder can use a vocabulary built from your own writing; that data never leaves your machine and is gitignored here.
 
-So cloning this gives you the full pipeline, but you'll need to record your own training data.
+So cloning this gives you the full pipeline, and the dataset lets you train and test on my sessions. To make it work for your own hands, you'll need to record your own data.
 
 ## Getting started
 
