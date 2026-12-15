@@ -50,7 +50,7 @@ Training uses a real keyboard as the teacher: you type normally while a keylogge
 
 A privacy-redacted set of my recordings is published as a dataset: **[pxshaa/bare-desk-typing](https://huggingface.co/datasets/pxshaa/bare-desk-typing)** on Hugging Face (CC BY-NC 4.0, about 450 MB).
 
-- **5 bare-desk sessions:** overhead video, hand landmarks and the prompted sentences, including both blind tests.
+- **5 bare-desk sessions:** overhead video, hand landmarks and the prompted sentences, including the second blind test and the live recording behind the tap/gap example. The first blind test is not included.
 - **5 keyboard sessions:** overhead video, hand landmarks and every key press. The laptop screen is pixelated and private passages are cut out.
 
 The dataset card describes every file, the splits and the redactions. Third-party datasets are linked there and below, not re-hosted.
